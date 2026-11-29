@@ -1,0 +1,6 @@
+{
+  "name": "ISA DANAT SERVIS",
+  "description": "Tezkor va ishonchli raqamli xizmatlar — Roblox Robux, Telegram Stars va Telegram Akkauntlar do'koni.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
